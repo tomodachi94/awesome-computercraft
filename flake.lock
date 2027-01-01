@@ -25,11 +25,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1767210689,
-        "narHash": "sha256-7NdUf2AJXd1eg+AzcNfrh4A5e60eNELK9AeSW6Xi/A8=",
+        "lastModified": 1798699736,
+        "narHash": "sha256-xQAWkXG5n1Reh5VymMyQsbUHhemRqeKTVYo7jw7jr1o=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "fe575ad78fa6df638340aa673ea84709c5bd5da0",
+        "rev": "2996381a2e5e795cb45c4fa0d24255d4684a71f1",
         "type": "github"
       },
       "original": {
@@ -49,11 +49,11 @@
     },
     "systems": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
@@ -65,11 +65,11 @@
     "vale-packages": {
       "flake": false,
       "locked": {
-        "lastModified": 1761220905,
-        "narHash": "sha256-pf9BBXvgppLLqeEpin/raT6hFV6nNaeBBBCBCVZdiIk=",
+        "lastModified": 1797970548,
+        "narHash": "sha256-1kIg4t9I8ygdA+5ZRPQfNsiXVhRfzjahnkzJsrajcVo=",
         "owner": "errata-ai",
         "repo": "packages",
-        "rev": "4ee7c9ce9a3bab4ab7aadba9cd0c69f122a77f87",
+        "rev": "1432e182a7f8546dfc46b796f9d63a7c7f126092",
         "type": "github"
       },
       "original": {
